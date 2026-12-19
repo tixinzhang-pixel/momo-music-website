@@ -1,23 +1,10 @@
 {
   "name": "momo-family-music-studio",
-  "version": "1.0.0",
-  "description": "Momo Family Music Studio Official Website - Avant-Garde Editorial Neo-Brutalism & Swiss Modern Graphic Design",
-  "main": "index.html",
+  "version": "2.0.0",
+  "description": "成都 Momo 音乐工作坊 · Momo Family Music Studio 官方网站",
   "scripts": {
     "start": "python3 -m http.server 8080",
-    "dev": "python3 -m http.server 8080",
-    "serve": "npx serve -l 8080 .",
-    "build": "node build.js"
+    "dev": "python3 -m http.server 8080"
   },
-  "keywords": [
-    "music-studio",
-    "jazz",
-    "double-bass",
-    "pedalboard",
-    "avant-garde",
-    "neo-brutalism",
-    "chengdu"
-  ],
-  "author": "Momo Family Music Studio Team",
   "license": "ISC"
 }
