@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>预约体验 | 成都 Momo 音乐工作坊</title>
+  <meta name="description" content="预约成都 Momo 音乐工作坊体验课、空间到访或会员咨询。可添加主理人微信，或留下联系方式。">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-cn">成都 Momo 音乐工作坊</span>
+        <span class="brand-en">Momo Family Music Studio</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航">
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="./index.html">理念</a>
+        <a href="./programs.html">课程</a>
+        <a href="./faculty.html">师资</a>
+        <a href="./spaces.html">空间</a>
+        <a href="./membership.html">营会与会员</a>
+        <a class="nav-cta" href="./contact.html" aria-current="page">预约体验</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>预约体验</h1>
+        <p>欢迎先来听一堂课、看一次排练，或只是把家里的音乐问题说清楚。没有销售流程，由主理人或导师直接回复。</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>微信</h2>
+          <p>扫描二维码添加主理人 Timo。微信名：MO 酱~</p>
+          <div class="qr-block">
+            <img src="./assets/images/contact/timo_wechat_qr.png" alt="主理人 Timo 的微信二维码">
+          </div>
+          <p class="address">桐梓林：成都市武侯区银都花园 14 栋 2 单元 101<br>麓湖：成都市天府新区麓坊中心 A 座 1 栋 811<br>到访需提前预约。</p>
+        </div>
+        <div>
+          <h2>留下联系方式</h2>
+          <p>本页为静态网站，提交后信息保存在您的浏览器中。为尽快得到回复，请同时添加上方微信，并说明预约意向。</p>
+          <form class="form" id="booking-form" novalidate>
+            <label>称呼
+              <input name="name" type="text" autocomplete="name" required>
+            </label>
+            <label>微信或手机号
+              <input name="contact" type="text" autocomplete="tel" required>
+            </label>
+            <label>意向
+              <select name="interest">
+                <option>体验课</option>
+                <option>家庭与儿童启蒙</option>
+                <option>青少年乐队</option>
+                <option>成人与爵士</option>
+                <option>艺考与留学</option>
+                <option>营会或大凉山公益行</option>
+                <option>家庭音乐年费会员</option>
+                <option>空间到访</option>
+              </select>
+            </label>
+            <label>想补充的情况
+              <textarea name="note" placeholder="年龄、乐器、是否零基础，或其他想先说明的事"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">提交预约意向</button>
+            <p class="form-error" id="form-error" hidden></p>
+            <p class="form-success" id="form-success" hidden tabindex="-1">已记下您的意向。请添加主理人微信，我们好尽快确认时间。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">成都 Momo 音乐工作坊</p>
+        <p>Momo Family Music Studio</p>
+      </div>
+      <div>
+        <p>桐梓林：成都市武侯区银都花园 14 栋 2 单元 101</p>
+        <p>麓湖：成都市天府新区麓坊中心 A 座 1 栋 811</p>
+      </div>
+      <div>
+        <p><a href="./programs.html">课程</a></p>
+        <p><a href="./faculty.html">师资</a></p>
+        <p><a href="./membership.html">营会与会员</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>
